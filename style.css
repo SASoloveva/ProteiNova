@@ -243,6 +243,8 @@ section {
 }
 
 .card {
+	display: flex;
+	flex-direction: column;
 	background: var(--white);
 	border: 1px solid #ecd8cc;
 	border-radius: 22px;
@@ -258,19 +260,20 @@ section {
 .card-img {
 	background: #f4e3d8;
 	padding: 12px;
+	flex: 0 0 auto;
 	
 }
 
 .card-img img {
 	width: 100%;
-	height: auto;      
-	display: block;    
-	object-fit: contain;
+	height: auto;
+	display: block;
 	border-radius: 12px;
 }
 
 .card-body {
 	padding: 22px;
+	flex: 1 1 auto;
 }
 
 .tag {
@@ -290,7 +293,7 @@ section {
 	font-size: 13px;
 	line-height: 1.65;
 	color: var(--muted);
-	min-height: 62px;
+	min-height: 0px;
 }
 
 .card-bottom {
@@ -561,10 +564,6 @@ footer {
 	.flavor-grid,
 	.protein-strip {
 		grid-template-columns: 1fr;
-	}
-
-	.card-img {
-		height: 230px;
 	}
 
 	section {
